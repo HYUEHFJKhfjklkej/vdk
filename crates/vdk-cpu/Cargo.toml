@@ -1,0 +1,12 @@
+[package]
+name = "vdk-cpu"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+log.workspace = true
+bitflags.workspace = true
+libc.workspace = true
+iced-x86.workspace = true
+vdk-mem = { path = "../vdk-mem" }

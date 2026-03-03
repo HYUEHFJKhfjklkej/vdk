@@ -1,0 +1,25 @@
+{
+  "HKEY_LOCAL_MACHINE": {
+    "SOFTWARE": {
+      "Microsoft": {
+        "Windows NT": {
+          "CurrentVersion": {
+            "ProductName": "Windows 10 Pro",
+            "CurrentBuild": "19045",
+            "CurrentVersion": "6.3"
+          }
+        },
+        "Windows": {
+          "CurrentVersion": {
+            "ProgramFilesDir": "C:\\Program Files",
+            "ProgramFilesDir (x86)": "C:\\Program Files (x86)",
+            "CommonFilesDir": "C:\\Program Files\\Common Files",
+            "ProgramFilesPath": "%ProgramFiles%"
+          }
+        }
+      }
+    }
+  },
+  "HKEY_CURRENT_USER": {},
+  "HKEY_CLASSES_ROOT": {}
+}

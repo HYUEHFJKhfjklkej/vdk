@@ -1,0 +1,10 @@
+[package]
+name = "vdk-pe"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+byteorder.workspace = true
+bitflags.workspace = true
+log.workspace = true

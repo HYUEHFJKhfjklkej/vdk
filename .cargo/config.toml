@@ -1,0 +1,11 @@
+# Native x86_64 execution via Rosetta 2 on Apple Silicon.
+# Requires: rustup target add x86_64-apple-darwin
+# Comment out if building without rustup or for testing on aarch64.
+#
+# [build]
+# target = "x86_64-apple-darwin"
+
+[target.x86_64-apple-darwin]
+# Shrink PAGEZERO to allow mapping Windows SharedUserData (KUSER_SHARED_DATA) at 0x7FFE0000.
+# Default macOS PAGEZERO is 4GB which prevents mapping low addresses.
+rustflags = ["-C", "link-args=-Wl,-pagezero_size,0x1000"]

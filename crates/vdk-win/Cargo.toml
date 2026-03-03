@@ -1,0 +1,18 @@
+[package]
+name = "vdk-win"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+log.workspace = true
+anyhow.workspace = true
+bitflags.workspace = true
+encoding_rs.workspace = true
+minifb.workspace = true
+libc.workspace = true
+vdk-mem = { path = "../vdk-mem" }
+vdk-cpu = { path = "../vdk-cpu" }
+vdk-fs = { path = "../vdk-fs" }
+vdk-registry = { path = "../vdk-registry" }
+vdk-env = { path = "../vdk-env" }

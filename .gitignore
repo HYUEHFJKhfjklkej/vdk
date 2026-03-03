@@ -1,0 +1,31 @@
+/target
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.a
+*.lib
+*.so
+*.dylib
+
+# Sysroot Windows DLLs (downloaded from Microsoft, not source)
+/sysroot/Windows/System32/*.dll
+
+# Test PE files
+/tests/*.exe
+/tests/**/*.exe
+/tests/**/*.dll
+/tests/**/*.wad
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Claude
+.claude/

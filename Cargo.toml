@@ -1,0 +1,51 @@
+[workspace]
+members = [
+    "crates/vdk-pe",
+    "crates/vdk-mem",
+    "crates/vdk-cpu",
+    "crates/vdk-loader",
+    "crates/vdk-win",
+    "crates/vdk-fs",
+    "crates/vdk-registry",
+    "crates/vdk-env",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+anyhow = "1"
+thiserror = "2"
+bitflags = "2"
+byteorder = "1"
+log = "0.4"
+env_logger = "0.11"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }
+encoding_rs = "0.8"
+libc = "0.2"
+iced-x86 = "1"
+minifb = "0.27"
+
+[package]
+name = "vdk"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+vdk-pe = { path = "crates/vdk-pe" }
+vdk-mem = { path = "crates/vdk-mem" }
+vdk-cpu = { path = "crates/vdk-cpu" }
+vdk-loader = { path = "crates/vdk-loader" }
+vdk-win = { path = "crates/vdk-win" }
+vdk-fs = { path = "crates/vdk-fs" }
+vdk-registry = { path = "crates/vdk-registry" }
+vdk-env = { path = "crates/vdk-env" }
+clap.workspace = true
+anyhow.workspace = true
+log.workspace = true
+env_logger.workspace = true

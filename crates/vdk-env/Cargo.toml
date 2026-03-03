@@ -1,0 +1,11 @@
+[package]
+name = "vdk-env"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+log.workspace = true
+byteorder.workspace = true
+vdk-mem = { path = "../vdk-mem" }
+vdk-cpu = { path = "../vdk-cpu" }
